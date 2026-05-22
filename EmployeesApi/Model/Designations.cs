@@ -6,8 +6,11 @@ namespace EmployeesApi.Model
     [Table("[dbo].[Designations]")]
     public class Designations
     {
-        [Key, DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int DesignationId { get; set; }
+
+        [Required]
         public string DesignationName { get; set; } = string.Empty;
     }
 }
